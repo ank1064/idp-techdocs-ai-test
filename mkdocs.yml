@@ -1,0 +1,5 @@
+site_name: AI Test Documentation
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
